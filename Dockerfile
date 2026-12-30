@@ -8,7 +8,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 
 WORKDIR /app
 
-RUN git clone https://github.com/kambleakash0/notebook-editor . && git checkout a129327e1e71fc61565039a667672a1007900eca
+RUN git clone https://github.com/kambleakash0/notebook-editor . && git checkout 6b05ef32198e6d5cb10693b199c326bcaeb524ea
 
 ENV PATH="/app/node_modules/.bin:$PATH"
 
